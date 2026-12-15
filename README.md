@@ -2,8 +2,7 @@
 
 An end-to-end Power BI project that analyses customer churn for **Databel**, a telecom company. The report covers data preparation in Power Query, a simple data model with a dedicated measures table, DAX measures, and an interactive one-page dashboard that shows who churns, why they churn, and how much revenue is lost.
 
-<img width="896" height="631" alt="image" src="https://github.com/user-attachments/assets/d25b0c1b-fd6f-4657-b6f8-514aed7bb8bd" />
-
+<img width="901" height="627" alt="image" src="https://github.com/user-attachments/assets/935a4ec9-f498-4ad6-b2a2-7ab45f0773c7" />
 
 ---
 
@@ -102,14 +101,29 @@ let
     })
 in
     #"Changed Type"
-   
+```
+
+**Calculated columns added in the model**
+
+```dax
+churn number =
+IF ( 'Databel - Data'[Churn Label] = "yes", 1, 0 )
+```
+
+Converts the churn label into 1 (churned) and 0 (retained), so churn can be summed and averaged.
+
+```dax
+Age (bins) =
+IF (
+    ISBLANK ( 'Databel - Data'[Age] ),
+    BLANK (),
+    INT ( 'Databel - Data'[Age] / 5 ) * 5
+)
+```
+
+Groups customers into 5-year age bands (15, 20, 25 ... 85) for the age analysis.
+
 ---
-
-
-
-
-
-
 
 ## Stage 2: Data Modeling
 
@@ -127,10 +141,6 @@ There are no relationships between the two tables, because the measures table on
 > ![Data model](images/data_model.png)
 
 ---
-
-
-
-
 
 ## Stage 3: DAX Measures
 
@@ -160,16 +170,6 @@ CALCULATE (
     [Avg Monthly Charge],
     'Databel - Data'[churn number] = 1
 ) * [Churned Customer]
-
-churn number =
-IF ( 'Databel - Data'[Churn Label] = "yes", 1, 0 )
-
-Age (bins) =
-IF (
-    ISBLANK ( 'Databel - Data'[Age] ),
-    BLANK (),
-    INT ( 'Databel - Data'[Age] / 5 ) * 5
-)
 ```
 
 | Measure | Meaning |
@@ -181,8 +181,7 @@ IF (
 | Avg Monthly Charge | Average monthly bill per customer |
 | Total Charge | Total amount charged |
 | Monthly Lost | Estimated monthly revenue lost: average monthly charge of churned customers multiplied by the number of churned customers |
-[Converts the churn label into 1 (churned) and 0 (retained), so churn can be summed and averaged][Groups customers into 5-year age bands (15, 20, 25 ... 85) for the age analysis.
-}
+
 ---
 
 ## Stage 4: Dashboard
@@ -211,9 +210,8 @@ The one-page report, **Churn Analytics Overview**, gives a view of customer risk
 - **Churned Customer by Churn Category** (pie chart)
 - **Total Customer and Churn rate by Age (bins)** (column and line combo chart)
 
-> Add your screenshot here: `images/dashboard.png`
->
-><img width="896" height="631" alt="image" src="https://github.com/user-attachments/assets/fc4fd667-c4d0-48cd-9184-903037ed8444" />
+<img width="901" height="627" alt="image" src="https://github.com/user-attachments/assets/6a134808-1b47-405d-8a85-b9a7b9e55e69" />
+
 
 ---
 
@@ -259,6 +257,6 @@ databel-churn-analytics-powerbi/
 
 ## Author
 
-"mahmoud abdelhamed"
+My Name "mahmoud abdelhamed"
 Gmail "melgamasy49@gmail.com
 Linkedin"https://www.linkedin.com/in/mahmoud-abd-elhamed-8bb015238/
