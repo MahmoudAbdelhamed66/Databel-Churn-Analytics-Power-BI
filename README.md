@@ -100,29 +100,7 @@ let
         {"Total Charges", Int64.Type}, {"Churn Category", type text},
         {"Churn Reason", type text}
     })
-in
-    #"Changed Type"
-```
 
-**Calculated columns added in the model**
-
-```dax
-churn number =
-IF ( 'Databel - Data'[Churn Label] = "yes", 1, 0 )
-```
-
-Converts the churn label into 1 (churned) and 0 (retained), so churn can be summed and averaged.
-
-```dax
-Age (bins) =
-IF (
-    ISBLANK ( 'Databel - Data'[Age] ),
-    BLANK (),
-    INT ( 'Databel - Data'[Age] / 5 ) * 5
-)
-```
-
-Groups customers into 5-year age bands (15, 20, 25 ... 85) for the age analysis.
 
 ---
 
@@ -171,6 +149,16 @@ CALCULATE (
     [Avg Monthly Charge],
     'Databel - Data'[churn number] = 1
 ) * [Churned Customer]
+
+churn number =
+IF ( 'Databel - Data'[Churn Label] = "yes", 1, 0 )
+
+Age (bins) =
+IF (
+    ISBLANK ( 'Databel - Data'[Age] ),
+    BLANK (),
+    INT ( 'Databel - Data'[Age] / 5 ) * 5
+)
 ```
 
 | Measure | Meaning |
@@ -182,7 +170,8 @@ CALCULATE (
 | Avg Monthly Charge | Average monthly bill per customer |
 | Total Charge | Total amount charged |
 | Monthly Lost | Estimated monthly revenue lost: average monthly charge of churned customers multiplied by the number of churned customers |
-
+[Converts the churn label into 1 (churned) and 0 (retained), so churn can be summed and averaged][Groups customers into 5-year age bands (15, 20, 25 ... 85) for the age analysis.
+}
 ---
 
 ## Stage 4: Dashboard
