@@ -100,9 +100,16 @@ let
         {"Total Charges", Int64.Type}, {"Churn Category", type text},
         {"Churn Reason", type text}
     })
-
-
+in
+    #"Changed Type"
+   
 ---
+
+
+
+
+
+
 
 ## Stage 2: Data Modeling
 
@@ -120,6 +127,10 @@ There are no relationships between the two tables, because the measures table on
 > ![Data model](images/data_model.png)
 
 ---
+
+
+
+
 
 ## Stage 3: DAX Measures
 
