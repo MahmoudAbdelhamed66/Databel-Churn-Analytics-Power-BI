@@ -2,8 +2,6 @@
 
 An end-to-end Power BI project that analyses customer churn for **Databel**, a telecom company. The report covers data preparation in Power Query, a simple data model with a dedicated measures table, DAX measures, and an interactive one-page dashboard that shows who churns, why they churn, and how much revenue is lost.
 
-<img width="901" height="627" alt="image" src="https://github.com/user-attachments/assets/935a4ec9-f498-4ad6-b2a2-7ab45f0773c7" />
-
 ---
 
 ## Table of Contents
@@ -210,8 +208,9 @@ The one-page report, **Churn Analytics Overview**, gives a view of customer risk
 - **Churned Customer by Churn Category** (pie chart)
 - **Total Customer and Churn rate by Age (bins)** (column and line combo chart)
 
-<img width="901" height="627" alt="image" src="https://github.com/user-attachments/assets/6a134808-1b47-405d-8a85-b9a7b9e55e69" />
-
+> Add your screenshot here: `images/dashboard.png`
+>
+> ![Dashboard](images/dashboard.png)
 
 ---
 
@@ -257,6 +256,5 @@ databel-churn-analytics-powerbi/
 
 ## Author
 
-My Name "mahmoud abdelhamed"
-Gmail "melgamasy49@gmail.com
-Linkedin"https://www.linkedin.com/in/mahmoud-abd-elhamed-8bb015238/
+**Your Name**
+[LinkedIn](https://www.linkedin.com/) | [GitHub](https://github.com/)

@@ -1,0 +1,364 @@
+createOrReplace
+
+	model Model
+		culture: en-US
+		defaultPowerBIDataSourceVersion: powerBI_V3
+		sourceQueryCulture: en-US
+		valueFilterBehavior: independent
+		dataAccessOptions
+			legacyRedirects
+			returnErrorValuesAsNull
+
+		table 'Databel - Data'
+			lineageTag: b07582a2-8010-4ff5-95dd-7fcbd2a0e3c0
+
+			column 'Customer ID'
+				dataType: string
+				lineageTag: 03183db7-4f5c-4576-908d-7f9aad8515c7
+				summarizeBy: none
+				sourceColumn: Customer ID
+
+				annotation SummarizationSetBy = Automatic
+
+			column 'Churn Label'
+				dataType: string
+				lineageTag: f9a7a467-9936-479e-8126-bee0b2b0af7c
+				summarizeBy: none
+				sourceColumn: Churn Label
+
+				annotation SummarizationSetBy = Automatic
+
+			column 'Account Length (in months)'
+				dataType: int64
+				formatString: 0
+				lineageTag: 54538d09-624b-4e7f-82f3-8aeb4177a9c3
+				summarizeBy: sum
+				sourceColumn: Account Length (in months)
+
+				annotation SummarizationSetBy = Automatic
+
+			column 'Local Calls'
+				dataType: int64
+				formatString: 0
+				lineageTag: 594f985b-6126-4533-b64e-c4dbd17a7d91
+				summarizeBy: sum
+				sourceColumn: Local Calls
+
+				annotation SummarizationSetBy = Automatic
+
+			column 'Local Mins'
+				dataType: double
+				lineageTag: 21108642-7b93-4270-b2b5-e8b5004ddd10
+				summarizeBy: sum
+				sourceColumn: Local Mins
+
+				annotation SummarizationSetBy = Automatic
+
+				annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+			column 'Intl Calls'
+				dataType: int64
+				formatString: 0
+				lineageTag: 1323c2c7-9879-45af-bfdb-50cc0e2fa5fe
+				summarizeBy: sum
+				sourceColumn: Intl Calls
+
+				annotation SummarizationSetBy = Automatic
+
+			column 'Intl Mins'
+				dataType: double
+				lineageTag: b78cb2be-f8c3-4f4f-b219-1df3785a6635
+				summarizeBy: sum
+				sourceColumn: Intl Mins
+
+				annotation SummarizationSetBy = Automatic
+
+				annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+			column 'Intl Active'
+				dataType: string
+				lineageTag: a72239d4-24ac-4646-8b19-5821f5d04ae5
+				summarizeBy: none
+				sourceColumn: Intl Active
+
+				annotation SummarizationSetBy = Automatic
+
+			column 'Intl Plan'
+				dataType: string
+				lineageTag: badb89aa-5b14-410a-b46f-190014bb0124
+				summarizeBy: none
+				sourceColumn: Intl Plan
+
+				annotation SummarizationSetBy = Automatic
+
+			column 'Extra International Charges'
+				dataType: int64
+				formatString: 0
+				lineageTag: 8c8428c0-6b9a-4828-a826-9f54ee192253
+				summarizeBy: sum
+				sourceColumn: Extra International Charges
+
+				annotation SummarizationSetBy = Automatic
+
+			column 'Customer Service Calls'
+				dataType: int64
+				formatString: 0
+				lineageTag: adbf2b6e-379a-4c4e-a802-74404ada2c3b
+				summarizeBy: sum
+				sourceColumn: Customer Service Calls
+
+				annotation SummarizationSetBy = Automatic
+
+			column 'Avg Monthly GB Download'
+				dataType: int64
+				formatString: 0
+				lineageTag: 87634794-9245-4b66-bba2-628669f29e70
+				summarizeBy: sum
+				sourceColumn: Avg Monthly GB Download
+
+				annotation SummarizationSetBy = Automatic
+
+			column 'Unlimited Data Plan'
+				dataType: string
+				lineageTag: 574860b1-79aa-4eb7-b605-09508f97e770
+				summarizeBy: none
+				sourceColumn: Unlimited Data Plan
+
+				annotation SummarizationSetBy = Automatic
+
+			column 'Extra Data Charges'
+				dataType: int64
+				formatString: 0
+				lineageTag: d4693df9-2ce7-4677-80ce-be67af068580
+				summarizeBy: sum
+				sourceColumn: Extra Data Charges
+
+				annotation SummarizationSetBy = Automatic
+
+			column State
+				dataType: string
+				lineageTag: 23e42cd8-c6f5-4774-8622-f88a35d31b78
+				summarizeBy: none
+				sourceColumn: State
+
+				annotation SummarizationSetBy = Automatic
+
+			column 'Phone Number'
+				dataType: string
+				lineageTag: 9b575977-682a-4b62-9f5c-70f7099ed70c
+				summarizeBy: none
+				sourceColumn: Phone Number
+
+				annotation SummarizationSetBy = Automatic
+
+			column Gender
+				dataType: string
+				lineageTag: 53c64624-47ae-459d-8215-b74c84f5b1e9
+				summarizeBy: none
+				sourceColumn: Gender
+
+				annotation SummarizationSetBy = Automatic
+
+			column Age
+				dataType: int64
+				formatString: 0
+				lineageTag: 51e64182-5069-406b-aaa2-368044263668
+				summarizeBy: sum
+				sourceColumn: Age
+
+				annotation SummarizationSetBy = Automatic
+
+				annotation __PBI_SemanticLinks = [{"LinkTarget":{"TableName":"Databel - Data","TableItemName":"Age (bins)","ObjectType":4},"LinkType":"UsedInGroup"}]
+
+			column 'Under 30'
+				dataType: string
+				lineageTag: 0e61f226-f61c-46de-9543-5a93adcb310d
+				summarizeBy: none
+				sourceColumn: Under 30
+
+				annotation SummarizationSetBy = Automatic
+
+			column Senior
+				dataType: string
+				lineageTag: b80d4230-b328-4219-9b99-54c12d97c0ce
+				summarizeBy: none
+				sourceColumn: Senior
+
+				annotation SummarizationSetBy = Automatic
+
+			column Group
+				dataType: string
+				lineageTag: 9b803b74-de68-40d7-951c-d7d0ad423d0a
+				summarizeBy: none
+				sourceColumn: Group
+
+				annotation SummarizationSetBy = Automatic
+
+			column 'Number of Customers in Group'
+				dataType: int64
+				formatString: 0
+				lineageTag: 018b7447-8800-412b-9b21-3fdf3bb00641
+				summarizeBy: sum
+				sourceColumn: Number of Customers in Group
+
+				annotation SummarizationSetBy = Automatic
+
+			column 'Device Protection & Online Backup'
+				dataType: string
+				lineageTag: 734c0188-d9f8-4665-a4be-4e46d4e76f83
+				summarizeBy: none
+				sourceColumn: Device Protection & Online Backup
+
+				annotation SummarizationSetBy = Automatic
+
+			column 'Contract Type'
+				dataType: string
+				lineageTag: 85e50d7c-c76c-4418-bcac-63c5d586c442
+				summarizeBy: none
+				sourceColumn: Contract Type
+
+				annotation SummarizationSetBy = Automatic
+
+			column 'Payment Method'
+				dataType: string
+				lineageTag: e2041776-b5f2-4d68-96ed-43d258260c37
+				summarizeBy: none
+				sourceColumn: Payment Method
+
+				annotation SummarizationSetBy = Automatic
+
+			column 'Monthly Charge'
+				dataType: int64
+				formatString: 0
+				lineageTag: 2fb57b53-3735-4bd8-bdaf-1463125032c2
+				summarizeBy: sum
+				sourceColumn: Monthly Charge
+
+				annotation SummarizationSetBy = Automatic
+
+			column 'Total Charges'
+				dataType: int64
+				formatString: 0
+				lineageTag: a649cbae-ae91-4771-a4b8-f4a592a3e6e7
+				summarizeBy: sum
+				sourceColumn: Total Charges
+
+				annotation SummarizationSetBy = Automatic
+
+			column 'Churn Category'
+				dataType: string
+				lineageTag: 764a2f9f-2701-4207-8b80-0be2503c0e02
+				summarizeBy: none
+				sourceColumn: Churn Category
+
+				annotation SummarizationSetBy = Automatic
+
+			column 'Churn Reason'
+				dataType: string
+				lineageTag: 7b48c79c-5d4e-4667-aea2-05a5a9f87316
+				summarizeBy: none
+				sourceColumn: Churn Reason
+
+				annotation SummarizationSetBy = Automatic
+
+			column 'churn number' = IF('Databel - Data'[Churn Label]="yes",1,0)
+				formatString: 0
+				lineageTag: 9c086bb3-049a-4e43-969d-24516b1e9c88
+				summarizeBy: sum
+
+				annotation SummarizationSetBy = Automatic
+
+			column 'Age (bins)' =
+					IF(
+						ISBLANK('Databel - Data'[Age]),
+						BLANK(),
+						INT('Databel - Data'[Age] / 5) * 5
+					)
+				formatString: 0
+				lineageTag: 4a128f05-ad85-466c-8927-36ee61c36dda
+				summarizeBy: none
+
+				extendedProperty GroupingMetadata = {"version":0,"groupedColumns":[{"Column":{"Expression":{"SourceRef":{"Entity":"Databel - Data"}},"Property":"Age"}}],"binningMetadata":{"binSize":{"value":5.0,"unit":0}}}
+
+				annotation GroupingDesignState = {"Version":0,"Sources":[{"Name":"d","Entity":"Databel - Data"}],"GroupedColumns":[{"Column":{"Expression":{"SourceRef":{"Source":"d"}},"Property":"Age"}}],"BinItem":{"Expression":{"Floor":{"Expression":{"Column":{"Expression":{"SourceRef":{"Source":"d"}},"Property":"Age"}},"Size":5.0}}}}
+
+				annotation SummarizationSetBy = Automatic
+
+			partition 'Databel - Data' = m
+				mode: import
+				source =
+						let
+						    Source = Csv.Document(File.Contents("C:\Users\future\OneDrive\Desktop\Mahmoud\data anyalises\Session 10\Databel - Data.csv"),[Delimiter=",", Columns=29, Encoding=1252, QuoteStyle=QuoteStyle.None]),
+						    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+						    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"Customer ID", type text}, {"Churn Label", type text}, {"Account Length (in months)", Int64.Type}, {"Local Calls", Int64.Type}, {"Local Mins", type number}, {"Intl Calls", Int64.Type}, {"Intl Mins", type number}, {"Intl Active", type text}, {"Intl Plan", type text}, {"Extra International Charges", Int64.Type}, {"Customer Service Calls", Int64.Type}, {"Avg Monthly GB Download", Int64.Type}, {"Unlimited Data Plan", type text}, {"Extra Data Charges", Int64.Type}, {"State", type text}, {"Phone Number", type text}, {"Gender", type text}, {"Age", Int64.Type}, {"Under 30", type text}, {"Senior", type text}, {"Group", type text}, {"Number of Customers in Group", Int64.Type}, {"Device Protection & Online Backup", type text}, {"Contract Type", type text}, {"Payment Method", type text}, {"Monthly Charge", Int64.Type}, {"Total Charges", Int64.Type}, {"Churn Category", type text}, {"Churn Reason", type text}})
+						in
+						    #"Changed Type"
+
+			annotation PBI_ResultType = Table
+
+		table _Measure
+			lineageTag: b117c878-7d1d-4208-ba5b-254a242314f7
+
+			measure 'Total Customer' = COUNTA('Databel - Data'[Customer ID])
+				formatString: 0
+				lineageTag: cbe17002-a423-4f62-b9a4-ab8d7fc36389
+
+				annotation PBI_FormatHint = {"isDecimal":true}
+
+			measure 'Churned Customer' = SUM('Databel - Data'[churn number])
+				formatString: 0
+				lineageTag: 06ec34aa-267f-4c73-868c-5945b67c3eda
+
+			measure 'Retained Customer' = [Total Customer] - [Churned Customer]
+				formatString: 0
+				lineageTag: f475840d-d4fc-4a56-b3fd-5acaa4e928e9
+
+			measure 'Avg Monthly Charge' = AVERAGE('Databel - Data'[Monthly Charge])
+				formatString: \$#,0;(\$#,0);\$#,0
+				lineageTag: ba171f54-c02c-49b1-8082-9cbda08a102e
+
+			measure 'Total Charge' = SUM('Databel - Data'[Total Charges])
+				formatString: \$#,0;(\$#,0);\$#,0
+				lineageTag: faf684e6-372f-4457-8fff-a4141bb16bf4
+				dataCategory: Uncategorized
+
+			measure 'Churn rate' = [Churned Customer]/[Total Customer]
+				formatString: 0.00%;-0.00%;0.00%
+				lineageTag: ea935380-c5e3-4b23-a56d-ff77c2372e09
+
+			measure 'Monthly Lost' =
+					
+					CALCULATE(
+					    [Avg Monthly Charge],
+					    'Databel - Data'[churn number] = 1
+					) * [Churned Customer]
+				formatString: \$#,0;(\$#,0);\$#,0
+				lineageTag: b3ccccd9-65a7-4745-87a7-6f8947d8432b
+
+				annotation PBI_FormatHint = {"currencyCulture":"en-US"}
+
+			column Column
+				formatString: 0
+				lineageTag: a18ba7df-7953-4bf3-9e88-d2c2465faefb
+				summarizeBy: sum
+				isNameInferred
+				sourceColumn: [Column]
+
+				annotation SummarizationSetBy = Automatic
+
+			partition _Measure = calculated
+				mode: import
+				source = Row("Column", BLANK())
+
+			annotation PBI_Id = 29b363f37192452ab615b6d630b0a05f
+
+			annotation 436ba87b-9c83-4389-a31b-ebd06a36be98 = {"Expression":""}
+
+		cultureInfo en-US
+
+		annotation __PBI_TimeIntelligenceEnabled = 1
+
+		annotation PBI_QueryOrder = ["Databel - Data"]
+
+		annotation PBI_ProTooling = ["TMDLView_Desktop"]
+
